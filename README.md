@@ -1,4 +1,30 @@
 # Machine Learning Notes    
+
+## Setup
+
+The notebooks run in a [uv](https://docs.astral.sh/uv/)-managed Python environment.
+
+```sh
+# one-time setup (installs Python 3.13 and all dependencies into .venv/)
+uv sync
+
+# start Jupyter with the project environment
+uv run jupyter lab
+```
+
+Dependencies are pinned in `pyproject.toml` and `uv.lock`.
+To add a package: `uv add <package>`.
+
+### Verify notebooks run
+
+```sh
+# execute a single notebook (does not modify the file)
+uv run jupyter execute N00_PythonBasics.ipynb
+
+# execute all notebooks
+uv run jupyter execute N*.ipynb
+```
+
 ## Notebook 00 Python Basics
 - NumPy
   - NumPy array manipulation
