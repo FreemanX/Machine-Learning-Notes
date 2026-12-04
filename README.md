@@ -70,9 +70,16 @@ uv run jupyter execute N*.ipynb
 - Gradient Boost
 
 ## Notebook 09 Neural Learning
+- Neuron model and Boolean functions (perceptron, batch rule, XOR failure)
+- Differentiable sigmoid neuron, gradient descent, backpropagation derivation
+- Multi-layer numpy network, MNIST
+
 
 ## Notebook 10 Unsupervised Learning
 - PCA
 - k-Means
+- EM and Gaussian mixtures
+- Hierarchical clustering
+- Cluster evaluation (silhouette, elbow)
 
 ## Notebook 11 PyTorch
